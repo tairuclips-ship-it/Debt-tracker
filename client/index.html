@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Clean Slate 2027</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="apple-touch-icon" href="icon-192.png" />
+<meta name="theme-color" content="#15171b" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="st-wrap">
+  <div class="st-transport">
+    <div class="st-transport-left">
+      <div class="st-session-title">SESSION // CLEAN SLATE 2027</div>
+      <div class="st-session-sub" id="st-date-sub">loading transport...</div>
+    </div>
+    <div class="st-transport-right">
+      <div class="st-metric">
+        <div class="st-metric-num" id="st-days-to-sept8">--</div>
+        <div class="st-metric-label">Days to Sep 8</div>
+      </div>
+      <div class="st-metric">
+        <div class="st-metric-num" id="st-months-to-clear">--</div>
+        <div class="st-metric-label">Months to $0</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="st-tabs">
+    <div class="st-tab active" data-tab="debt">Debt Console</div>
+    <div class="st-tab" data-tab="routine">Daily Session</div>
+  </div>
+
+  <div class="st-body">
+    <div id="st-tab-debt">
+      <div class="st-summary-row">
+        <div class="st-summary-card led-amber">
+          <div class="st-metric-num" id="st-total-remaining">$0</div>
+          <div class="st-metric-label">Total Remaining</div>
+        </div>
+        <div class="st-summary-card">
+          <div class="st-metric-num" id="st-total-min">$0</div>
+          <div class="st-metric-label">Total Min/mo</div>
+        </div>
+        <div class="st-summary-card led-green">
+          <div class="st-metric-num" id="st-pct-cleared">0%</div>
+          <div class="st-metric-label">Cleared</div>
+        </div>
+      </div>
+
+      <div class="st-extra-row">
+        <span>Extra $/mo toward payoff:</span>
+        <input type="range" id="st-extra-slider" min="0" max="1000" step="25" value="0"/>
+        <span id="st-extra-val" style="color:var(--text);min-width:50px;">$0</span>
+      </div>
+
+      <div id="st-debt-list"></div>
+
+      <div class="st-add-row">
+        <input class="st-input" id="st-new-name" placeholder="Card / debt name"/>
+        <input class="st-input" id="st-new-balance" placeholder="Balance $" type="number"/>
+        <input class="st-input" id="st-new-apr" placeholder="APR %" type="number"/>
+        <input class="st-input" id="st-new-min" placeholder="Min pay $" type="number"/>
+        <button class="st-btn primary" id="st-add-debt">+ Add Debt</button>
+      </div>
+    </div>
+
+    <div id="st-tab-routine" class="st-hidden">
+      <div class="st-today-bar">
+        <span class="st-today-label">TODAY</span>
+        <div class="st-today-track"><div class="st-today-fill" id="st-today-fill" style="width:0%"></div></div>
+        <span class="st-today-label" id="st-today-count">0/0</span>
+      </div>
+      <div class="st-pillars" id="st-pillars"></div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(()=>{});
+  }
+</script>
+</body>
+</html>

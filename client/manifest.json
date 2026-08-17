@@ -1,0 +1,14 @@
+{
+  "name": "Clean Slate 2027",
+  "short_name": "Clean Slate",
+  "description": "Debt payoff console + daily routine tracker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#15171b",
+  "theme_color": "#15171b",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

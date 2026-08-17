@@ -1,0 +1,38 @@
+{
+  "debts": [
+    {
+      "id": 1,
+      "name": "FlexaPay",
+      "balance": 772,
+      "original": 772,
+      "apr": 0,
+      "min": 0
+    },
+    {
+      "id": 2,
+      "name": "Synchrony Bank",
+      "balance": 755.61,
+      "original": 755.61,
+      "apr": 0,
+      "min": 0
+    },
+    {
+      "id": 3,
+      "name": "Xfinity WiFi",
+      "balance": 270.96,
+      "original": 270.96,
+      "apr": 0,
+      "min": 0
+    },
+    {
+      "id": 4,
+      "name": "Mom",
+      "balance": 1500,
+      "original": 1500,
+      "apr": 0,
+      "min": 0
+    }
+  ],
+  "extraPayment": 0,
+  "routineHistory": {}
+}
