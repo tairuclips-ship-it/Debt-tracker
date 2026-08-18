@@ -3,7 +3,7 @@
 // After deploying the backend (e.g. to Render), replace this with that URL.
 const API_BASE = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
   ? 'http://localhost:4000'
-  : 'https://YOUR-BACKEND-URL.onrender.com'; // <-- replace after deploying
+  : 'https://debt-tracker-vcrm.onrender.com'; // <-- replace after deploying
 
 const PROJECT_END = new Date('2026-09-08T00:00:00');
 const today = new Date();
